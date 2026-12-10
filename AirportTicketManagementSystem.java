@@ -1,6 +1,7 @@
 
 
 import java.util.Scanner;
+import java.time.LocalDate;
 
 // ============================================================
 // ==================== DOMAIN CLASSES ========================
@@ -1269,7 +1270,7 @@ public class AirportTicketManagementSystem {
         System.out.print("Overflow waitlist: "); overflowWaitlists[idx].displayQueue();
     }
 
-    String currentDate() { return "2026-12-01"; }
+    String currentDate() { return LocalDate.now().toString(); }
 
     // ---------------- INPUT HELPERS ----------------
 
